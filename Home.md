@@ -1,4 +1,5 @@
 ## **Even just practising it for few minutes per day can lead to inner calm**
+
  
 Most of us face stressful situations during our lives, ranging from minor frustration such as traffic jams to more serious concerns, such as a loved one's grave illness. Regardless of what the cause, anxiety floods our body with hormones. Our heart pumps, our breathing speeds up, and our muscles tense.
 This so-called "stress reaction" is a normal reaction to threatening scenarios, honed in our prehistory to help us survive threats like an animal attack or even a flood. Today, we rarely face these bodily dangers, but challenging scenarios in daily life may set off the stress response. We can't prevent all sources of anxiety in our own lives, nor would we want to. But we could develop healthier ways of responding to them.
